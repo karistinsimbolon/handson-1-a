@@ -1,4 +1,4 @@
 Nama		: Karistin Simbolon
 Nim 		: 2482003
-Email		: karistinsimbolon@gmail.com
+Email		: 2482003@unai.edu
 Mata Kuliah	: Pemograman berorientasi objek (SI)
